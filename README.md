@@ -31,13 +31,13 @@ mvn -pl spring-boot-app spring-boot:run
 Run the command-line application with an optional name. It prints a greeting and exits.
 
 ```sh
-mvn -pl spring-boot-cli spring-boot:run -Dspring-boot.run.arguments=Sachin
+mvn -pl spring-boot-cli spring-boot:run -Dspring-boot.run.arguments=Name
 ```
 
 After `mvn package`, the executable JARs are in each module's `target/` directory. For example
 
 ```sh
-java -jar spring-boot-cli/target/spring-boot-cli-0.0.1-SNAPSHOT.jar Sachin
+java -jar spring-boot-cli/target/spring-boot-cli-0.0.1-SNAPSHOT.jar Name
 ```
 
 To add another module, create its directory and `pom.xml`, set its parent to `com.javaplayground:java-playground:0.0.1-SNAPSHOT`, and add its directory name to the root POM's `<modules>` list.
