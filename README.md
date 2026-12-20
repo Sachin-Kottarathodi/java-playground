@@ -40,4 +40,4 @@ After `mvn package`, the executable JARs are in each module's `target/` director
 java -jar spring-boot-cli/target/spring-boot-cli-0.0.1-SNAPSHOT.jar Sachin
 ```
 
-To add another module, create its directory and `pom.xml`, set its parent to `com.example.javaplayground:java-playground:0.0.1-SNAPSHOT`, and add its directory name to the root POM's `<modules>` list.
+To add another module, create its directory and `pom.xml`, set its parent to `com.javaplayground:java-playground:0.0.1-SNAPSHOT`, and add its directory name to the root POM's `<modules>` list.
