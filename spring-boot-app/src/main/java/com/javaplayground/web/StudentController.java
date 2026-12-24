@@ -48,8 +48,8 @@ public class StudentController {
 
     @GetMapping("/students/{id}")
     public ResponseEntity<Student> getStudent(@PathVariable("id") long id) {
-        Student student = studentBao.findStudent(id)
-                .orElseThrow(() -> new StudentNotFoundException(id));
+        Student student = studentBao.findStudent(id).get();
+//                .orElseThrow(() -> new StudentNotFoundException(id));
         return ResponseEntity.ok(student);
     }
 }
