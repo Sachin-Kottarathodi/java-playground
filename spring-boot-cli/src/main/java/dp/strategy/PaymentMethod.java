@@ -1,4 +1,4 @@
-package strategy;
+package dp.strategy;
 
 public interface PaymentMethod {
 

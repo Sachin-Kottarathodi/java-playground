@@ -1,7 +1,5 @@
-package strategy;
+package dp.strategy;
 
-
-import org.springframework.stereotype.Component;
 
 public class SimplePaymentFactory {
 
